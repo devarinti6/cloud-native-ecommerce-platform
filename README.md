@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!-- <p align="center">
 <img src="/src/frontend/static/icons/Hipster_HeroLogoMaroon.svg" width="300" alt="Online Boutique" />
 </p> -->
@@ -165,3 +166,7 @@ Find **Protocol Buffers Descriptions** at the [`./protos` directory](/protos).
 - [Google Cloud Next'18 London – Keynote](https://youtu.be/nIq2pkNcfEI?t=3071)
   showing Stackdriver Incident Response Management
 - [Microservices demo showcasing Go Micro](https://github.com/go-micro/demo)
+=======
+# cloud-native-ecommerce-platform
+Kubernetes-based cloud-native e-commerce platform with DevOps automation and monitoring
+>>>>>>> origin/main
